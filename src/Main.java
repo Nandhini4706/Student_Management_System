@@ -36,13 +36,13 @@ public class Main{
                 if (list.isEmpty()) {
                     System.out.println("No found");
                 } else {
-                    System.out.println("----------------------------------------------------");
+                    System.out.println("-----------------------------------------------------");
                     System.out.println("|        Student Name       |           Age         |");
                     System.out.println("----------------------------------------------------");
                     for (int i = 0; i < list.size(); i += 2) {
                         System.out.println("|        " + list.get(i) + "                              " + list.get(i+1) + "        |");
                     }
-                    System.out.println("----------------------------------------------------");
+                    System.out.println("-----------------------------------------------------");
                 }
             }
         }
