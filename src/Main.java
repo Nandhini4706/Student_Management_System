@@ -8,6 +8,7 @@ public class Main{
             System.out.println("1. Add Student");
             System.out.println("2. Delete Student");
             System.out.println("3. View List");
+            System.out.println("4. Update Name");
             System.out.println("------------------------------------------");
             System.out.println("Enter choice");
             int n = sc.nextInt();
@@ -43,6 +44,18 @@ public class Main{
                         System.out.println("|        " + list.get(i) + "                              " + list.get(i+1) + "        |");
                     }
                     System.out.println("----------------------------------------------------");
+                }
+            }else if(n==4){
+                System.out.println("Enter name");
+                String str=sc.nextLine();
+                if(list.contains(str)){
+                    int index=list.indexOf(str);
+                    System.out.println("Enter Updated age");
+                    String age=sc.nextLine();
+                    list.set(index+1, age);
+                    System.out.println("Updated Successfully!!!");
+                }else{
+                    System.out.println("Not Found");
                 }
             }
         }
